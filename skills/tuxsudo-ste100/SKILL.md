@@ -1,7 +1,7 @@
 ---
 name: tuxsudo-ste100
 description: Rewrites agent-directed text into ASD-STE100 Simplified Technical English. Covers the instructions, rules and procedures in SKILL.md, AGENTS.md, CLAUDE.md, GEMINI.md and their supporting docs, or any pasted text the user says is aimed at an agent. Use it when the user asks to apply ASD-STE100, STE or Simplified Technical English to agent instructions, or to make a skill, AGENTS.md, CLAUDE.md, prompt, rules file or runbook clearer, shorter or less ambiguous for an AI agent. Changes directive sentences only. Code, commands, paths, tables, quotes, examples, comments, links and frontmatter stay exactly as written. Not for READMEs, articles or other text written for people.
-metadata: {version: "1.0.0"}
+metadata: {version: "1.0.1"}
 ---
 
 # STE for agent directives
@@ -9,8 +9,8 @@ metadata: {version: "1.0.0"}
 Rewrite the sentences that tell an agent to do, avoid, check or prefer something, so
 that they follow ASD-STE100 writing rules. Leave everything else exactly as it is.
 
-`<skill-dir>` below means the folder that contains this SKILL.md. In this project it is
-`.agents/skills/tuxsudo-ste100`. The checker is `<skill-dir>/scripts/ste_check.ts`.
+`<skill-dir>` below means the folder that contains this SKILL.md. The checker is
+`<skill-dir>/scripts/ste_check.ts`.
 
 ## 1. Decide the scope
 
