@@ -18,11 +18,13 @@ npx skills add tuxsudo/skills --skill tuxsudo-judge
 
 ## Skills
 
+<!-- skills:start -->
 - `tuxsudo-adhd`: Formats responses in an answer-first, skimmable style.
 - `tuxsudo-agent-docs`: Guides writing SKILL.md, AGENTS.md, and skill reference files. Includes a docs checker.
 - `tuxsudo-commit`: Writes git commit messages in one format. Uses `tuxsudo-adhd` for the body. Install both.
 - `tuxsudo-judge`: Builds an LLM judge or code grader, checks it against labeled items, and reports agreement.
 - `tuxsudo-ste100`: Rewrites agent-directed text into ASD-STE100 Simplified Technical English.
+<!-- skills:end -->
 
 ## Versions
 
