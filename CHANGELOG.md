@@ -1,5 +1,10 @@
 # Changelog
 
+## tuxsudo-adhd 1.0.0 (2026-12-02)
+
+- Apply Prettier and the STE rules to skill docs
+- Add tuxsudo-adhd response skill
+
 ## tuxsudo-ste100 1.0.1 (2026-12-02)
 
 - Describe skill folders without repo paths
