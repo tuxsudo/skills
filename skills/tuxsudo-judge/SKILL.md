@@ -1,14 +1,14 @@
 ---
 name: tuxsudo-judge
 description: Builds an LLM judge or code grader for a task, checks it against labeled items, and runs it on the data. Evaluates the sources and the criterion, picks the judge type, writes the judge files, and reports TPR, TNR, and agreement. Use when the user asks to judge, grade, score, rate, compare, or evaluate outputs, answers, summaries, or agent runs, to build an LLM-as-judge, or to check whether a judge is reliable. Not for running this repo's skill evals (npm run evals) or for writing SKILL.md files (tuxsudo-agent-docs).
-metadata: {version: "1.0.0"}
+metadata: {version: "1.0.1"}
 ---
 
 # Judge
 
 Build a judge that fits the task. Check it against labeled items. Run it on the data.
 
-`<skill-dir>` means `.agents/skills/tuxsudo-judge` in this project. The runner is `<skill-dir>/scripts/run-judge.ts`. Run it with `node`. It needs no build step.
+`<skill-dir>` means the folder that contains this SKILL.md. The runner is `<skill-dir>/scripts/run-judge.ts`. Run it with `node`. It needs no build step.
 
 Put each judge in `judges/<name>/` in the project. Name the folder after the criterion, such as `judges/tone-check/`. Use another folder only when the user names one.
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## tuxsudo-judge 1.0.1 (2026-12-02)
+
+- Describe skill folders without repo paths
+
 ## tuxsudo-ste100 1.0.0 (2026-12-02)
 
 - Add an eval runner for skill cases
