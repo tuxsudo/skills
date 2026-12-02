@@ -31,4 +31,4 @@ Run `npx skills update` to get the latest versions.
 
 ## License
 
-No license yet. Until one is added, all rights are reserved.
+MIT. See [LICENSE](LICENSE).
