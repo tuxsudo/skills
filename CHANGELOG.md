@@ -1,5 +1,10 @@
 # Changelog
 
+## tuxsudo-agent-docs 1.0.0 (2026-12-02)
+
+- Bundle the docs checker in the agent-docs skill
+- Add a docs check for agent instruction files
+
 ## tuxsudo-commit 1.0.0 (2026-12-02)
 
 - Rename the commit skill and add options
