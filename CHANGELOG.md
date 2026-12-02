@@ -1,5 +1,9 @@
 # Changelog
 
+## tuxsudo-commit 1.0.0 (2026-12-02)
+
+- Rename the commit skill and add options
+
 ## tuxsudo-adhd 1.0.0 (2026-12-02)
 
 - Apply Prettier and the STE rules to skill docs
